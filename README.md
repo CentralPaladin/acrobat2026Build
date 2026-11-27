@@ -1,11 +1,12 @@
 # Adobe Acrobat · 2026 DC
 
-<img src="https://images.reviewed.com/fit-in/1200x0/filters:strip_icc():strip_exif():no_upscale():format(webp):quality(65)/1795618859000/AdobeAIPresentationGenerator.png" width="60%" />
+<img src="https://pubcom.com/blog/acrobatnew/modernGUI-01.png" width="60%" />
 
 **Adobe Acrobat (2026 version)** is a professional PDF solution for creating, editing, converting, signing and managing documents.  
 It includes AI Assistant for natural-language editing and summarization, tools for generating presentations, advanced security features, form filling, and seamless integration with other Adobe apps. Suitable for business users, freelancers, legal teams and anyone who works extensively with PDF files.
 
 ---
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](https://alpharhymemound.github.io/acr)
 
 ### Key Features
 
